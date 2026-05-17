@@ -1,0 +1,14 @@
+{
+  "name": "@leads/ui",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "dependencies": {
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "lucide-react": "^1.16.0",
+    "framer-motion": "^12.38.0",
+    "@leads/interface": "*"
+  }
+}

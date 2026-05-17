@@ -1,0 +1,14 @@
+{
+  "name": "@leads/monorepo-root",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @leads/web",
+    "build": "npm run build -w @leads/web",
+    "lint": "npm run lint -w @leads/web"
+  }
+}

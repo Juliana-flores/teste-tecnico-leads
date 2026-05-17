@@ -1,0 +1,66 @@
+:root {
+  /* Base Layout Colors (Premium Light Theme) */
+  --bg-base: #FFFFFF;
+  --bg-surface: rgba(248, 250, 252, 0.75); /* Clean off-white translucent slate */
+  --bg-surface-solid: #f8fafc;
+  --bg-surface-hover: rgba(241, 245, 249, 0.95);
+  
+  /* Brand Primary & Glow (#756DD4 - Lavender Purple) */
+  --primary: #756DD4;
+  --primary-hover: #625abf;
+  --primary-glow: rgba(117, 109, 212, 0.08);
+  
+  /* Brand Accent & Glow (#78CF46 - Vibrant Green) */
+  --accent: #78CF46;
+  --accent-hover: #62bd30;
+  --accent-glow: rgba(120, 207, 70, 0.08);
+
+  /* Helper Color Palette */
+  --indigo: #78CF46; 
+  --purple-light: #756DD4; /* Lavender Purple for light mode text gradient */
+  --gray-dark: #e2e8f0;    /* Light gray panel */
+  --white: #ffffff;
+
+  /* Highlight Effects (#DFF8BC - Pastel Lime Yellow) */
+  --highlight: #DFF8BC;
+  --highlight-glow: rgba(223, 248, 188, 0.25);
+
+  /* Status Colors */
+  --success: #67A942; 
+  --success-glow: rgba(103, 169, 66, 0.08);
+  
+  --warning: #f59e0b;
+  --warning-glow: rgba(245, 158, 11, 0.08);
+  
+  --danger: #ef4444;
+  --danger-light: #dc2626; /* Darker red for perfect light background legibility */
+  --danger-glow: rgba(239, 68, 68, 0.08);
+
+  /* Text & Borders (Optimized for #FFFFFF background legibility) */
+  --text-main: #0f172a;       /* Deep slate navy black */
+  --text-secondary: #334155;  /* Slate gray */
+  --text-muted: #64748b;      /* Cool gray muted */
+  --border-color: rgba(15, 23, 42, 0.08);
+  --border-focus: rgba(117, 109, 212, 0.4);
+
+  /* RGB Channel Tokens (Calculated precisely) */
+  --bg-base-rgb: 255, 255, 255;      /* #FFFFFF */
+  --primary-rgb: 117, 109, 212;      /* #756DD4 */
+  --accent-rgb: 120, 207, 70;        /* #78CF46 */
+  --success-rgb: 103, 169, 66;       /* #67A942 */
+  --highlight-rgb: 223, 248, 188;    /* #DFF8BC */
+  --white-rgb: 255, 255, 255;        /* #FFFFFF */
+  --black-rgb: 15, 23, 42;           /* Deep slate black channel for adaptive opacity */
+
+  /* Typography */
+  --font-main: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Outfit', 'Inter', sans-serif;
+
+  /* Shadows and Borders (Adapted for clean light mode) */
+  --glass-shadow: 0 8px 32px 0 rgba(15, 23, 42, 0.06);
+  --glow-shadow: 0 0 20px rgba(117, 109, 212, 0.06);
+  --glass-border: 1px solid rgba(15, 23, 42, 0.08);
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+}
